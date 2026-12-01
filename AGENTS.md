@@ -33,5 +33,5 @@ pnpm visualcheck     # 两后端目验样张一键出图（产物 gitignore，�
 - **无 DOM lib**：tsconfig 不开 DOM，src 引 `document`/`window` 直接编译失败；需要 DOM 的包去 canvas-web 仓，未来 Node 渲染器也必须保持零 DOM。
 - **往返恒等**：`decodeGraph → encodeGraph` 输出与输入键级恒等；改 decode/encode 前先确认 wire 面是否与 PHP/Go 对齐——wire 改动需三端同步 + fixture 重导。
 - **底座升级必须过目验样张门禁**（工票 12 成文，04/05 号决议的纪律）：`@napi-rs/canvas` 与 `pdfkit` 都精确钉版本——native 库/pdfkit 行为即渲染契约，任何一方版本升级必须先 `pnpm visualcheck` 出两后端样张人工目验通过（九条验收线逐条在位），再合入；只过单测不过样张不算通过（对位 go-canvas「升级必须过 make visual-check」同款纪律）。
-- **发布**：`pnpm publish`（读 `publishConfig`，access public）；版本以 git tag 为准；仓库变多包后改用 per-package tag（如 `canvas/vX.Y.Z`）。
+- **发布**：`pnpm publish`（读 `publishConfig`，access public）；版本以 git tag 为准；仓库变多包后改用 per-package tag（如 `canvas/vX.Y.Z`）；发版与 tag 一一对应——npm 每发布一个版本，必须在对应发版 commit 上落同名 tag（发布 tarball 与本地构建逐文件比对一致后才落，不一致停手交人工裁决，不带病打 tag）。
 - `.npmrc` 不配镜像（CI 走 npmjs；本机安装按次指定 npmmirror）。
