@@ -1,7 +1,7 @@
 {
     "name": "@hankchen/canvas-image-renderer",
     "version": "0.1.0",
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "description": "graph → 透明底 PNG 的 Node 渲染后端：@napi-rs/canvas 五原语实现、EXIF 混合口径、资源物化默认接线（对位 go-canvas/image-renderer）",
     "type": "module",
     "exports": {

@@ -1,7 +1,7 @@
 {
     "name": "@hankchen/canvas-pdf-renderer",
     "version": "0.1.0",
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "description": "PDF 渲染后端：pdfkit 底座实现核心五原语渲染契约，画布页序列 → PDF 文档字节（Node 世界，零 DOM）",
     "type": "module",
     "exports": {

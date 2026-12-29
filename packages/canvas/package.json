@@ -1,7 +1,7 @@
 {
     "name": "@hankchen/canvas",
     "version": "2.2.0",
-    "license": "MIT",
+    "license": "SEE LICENSE IN LICENSE",
     "description": "文档模型：graph 类型与解码校验、画布/图层纯结构、布局纯函数、五原语渲染契约——零 DOM、零运行时依赖",
     "type": "module",
     "exports": {
